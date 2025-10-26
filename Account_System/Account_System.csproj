@@ -1,0 +1,362 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1EDA4A0B-EB90-49E8-9FCC-A4CF55C5CE9F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Account_System</RootNamespace>
+    <AssemblyName>Account_System</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BL\Accounts\CLS_Account.cs" />
+    <Compile Include="BL\Bonds\CLS_Bond.cs" />
+    <Compile Include="BL\Journal\CLS_Journal.cs" />
+    <Compile Include="PL\Journal\Form_Journal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\Journal\Form_Journal.Designer.cs">
+      <DependentUpon>Form_Journal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\Report\chartOfAccountSys.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>chartOfAccountSys.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="BL\SYSForms\CLS_SYSForm.cs" />
+    <Compile Include="PL\SYSForms\Form_Backup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Backup.Designer.cs">
+      <DependentUpon>Form_Backup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Restore.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Restore.Designer.cs">
+      <DependentUpon>Form_Restore.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BL\Users\CLS_User.cs" />
+    <Compile Include="BL\Users\Login.cs" />
+    <Compile Include="DAL\connectDB.cs" />
+    <Compile Include="PL\Account\Form_Accounts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\Account\Form_Accounts.Designer.cs">
+      <DependentUpon>Form_Accounts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\Account\Form_Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\Account\Form_Search.Designer.cs">
+      <DependentUpon>Form_Search.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\Bonds\Form_Bonds.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\Bonds\Form_Bonds.Designer.cs">
+      <DependentUpon>Form_Bonds.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\Form_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\Form_Login.Designer.cs">
+      <DependentUpon>Form_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\Form_Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\Form_Main.Designer.cs">
+      <DependentUpon>Form_Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\Report\DT_Acc_Report.cs">
+      <DependentUpon>DT_Acc_Report.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PL\Report\DT_Acc_Report.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DT_Acc_Report.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PL\Report\Form_End_Balance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\Report\Form_End_Balance.Designer.cs">
+      <DependentUpon>Form_End_Balance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\Report\ReportBonds.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ReportBonds.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="PL\Report\Form_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\Report\Form_Report.Designer.cs">
+      <DependentUpon>Form_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\Report\report_acc_sheet.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>report_acc_sheet.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PL\Report\rpt_end_balance.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rpt_end_balance.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PL\Report\rpt_trail_balance.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rpt_trail_balance.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Acc_Query.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Acc_Query.Designer.cs">
+      <DependentUpon>Form_Acc_Query.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Acc_Sheet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Acc_Sheet.Designer.cs">
+      <DependentUpon>Form_Acc_Sheet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Cash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Cash.Designer.cs">
+      <DependentUpon>Form_Cash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Company.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Company.Designer.cs">
+      <DependentUpon>Form_Company.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_ConFormat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_ConFormat.Designer.cs">
+      <DependentUpon>Form_ConFormat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Curr.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\SYSForms\Form_Curr.Designer.cs">
+      <DependentUpon>Form_Curr.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\Report\Form_Trail_Balance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\Report\Form_Trail_Balance.Designer.cs">
+      <DependentUpon>Form_Trail_Balance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\Users\Form_Users.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\Users\Form_Users.Designer.cs">
+      <DependentUpon>Form_Users.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="PL\Journal\Form_Journal.resx">
+      <DependentUpon>Form_Journal.cs</DependentUpon>
+    </EmbeddedResource>
+    <Content Include="PL\Report\chartOfAccountSys.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>chartOfAccountSys.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="PL\SYSForms\Form_Backup.resx">
+      <DependentUpon>Form_Backup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\SYSForms\Form_Restore.resx">
+      <DependentUpon>Form_Restore.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\Account\Form_Accounts.resx">
+      <DependentUpon>Form_Accounts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\Account\Form_Search.resx">
+      <DependentUpon>Form_Search.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\Bonds\Form_Bonds.resx">
+      <DependentUpon>Form_Bonds.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\Form_Login.resx">
+      <DependentUpon>Form_Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\Form_Main.resx">
+      <DependentUpon>Form_Main.cs</DependentUpon>
+    </EmbeddedResource>
+    <Content Include="PL\Report\ReportBonds.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ReportBonds.cs</LastGenOutput>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="PL\Report\Form_End_Balance.resx">
+      <DependentUpon>Form_End_Balance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\Report\Form_Report.resx">
+      <DependentUpon>Form_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\Report\report_acc_sheet.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>report_acc_sheet.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\Report\rpt_end_balance.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rpt_end_balance.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\Report\rpt_trail_balance.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rpt_trail_balance.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\SYSForms\Form_Acc_Query.resx">
+      <DependentUpon>Form_Acc_Query.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\SYSForms\Form_Acc_Sheet.resx">
+      <DependentUpon>Form_Acc_Sheet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\SYSForms\Form_Cash.resx">
+      <DependentUpon>Form_Cash.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\SYSForms\Form_Company.resx">
+      <DependentUpon>Form_Company.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\SYSForms\Form_ConFormat.resx">
+      <DependentUpon>Form_ConFormat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\SYSForms\Form_Curr.resx">
+      <DependentUpon>Form_Curr.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\Report\Form_Trail_Balance.resx">
+      <DependentUpon>Form_Trail_Balance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\Users\Form_Users.resx">
+      <DependentUpon>Form_Users.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="PL\Report\DT_Acc_Report.xsc">
+      <DependentUpon>DT_Acc_Report.xsd</DependentUpon>
+    </None>
+    <None Include="PL\Report\DT_Acc_Report.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DT_Acc_Report.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PL\Report\DT_Acc_Report.xss">
+      <DependentUpon>DT_Acc_Report.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="BL\Report\" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

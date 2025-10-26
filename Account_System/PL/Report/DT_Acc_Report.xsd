@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DT_Acc_Report" targetNamespace="http://tempuri.org/DT_Acc_Report.xsd" xmlns:mstns="http://tempuri.org/DT_Acc_Report.xsd" xmlns="http://tempuri.org/DT_Acc_Report.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DT_Acc_Report" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DT_Acc_Report" msprop:Generator_UserDSName="DT_Acc_Report">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Account_x0020_Data_x0020_Sheet" msprop:Generator_TableClassName="Account_Data_SheetDataTable" msprop:Generator_TableVarName="tableAccount_Data_Sheet" msprop:Generator_RowChangedName="Account_Data_SheetRowChanged" msprop:Generator_TablePropName="Account_Data_Sheet" msprop:Generator_RowDeletingName="Account_Data_SheetRowDeleting" msprop:Generator_RowChangingName="Account_Data_SheetRowChanging" msprop:Generator_RowEvHandlerName="Account_Data_SheetRowChangeEventHandler" msprop:Generator_RowDeletedName="Account_Data_SheetRowDeleted" msprop:Generator_RowClassName="Account_Data_SheetRow" msprop:Generator_UserTableName="Account Data Sheet" msprop:Generator_RowEvArgName="Account_Data_SheetRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Date" msprop:Generator_ColumnVarNameInTable="columnDate" msprop:Generator_ColumnPropNameInRow="Date" msprop:Generator_ColumnPropNameInTable="DateColumn" msprop:Generator_UserColumnName="Date" type="xs:string" minOccurs="0" />
+              <xs:element name="Process_x0020_Name" msprop:Generator_ColumnVarNameInTable="columnProcess_Name" msprop:Generator_ColumnPropNameInRow="Process_Name" msprop:Generator_ColumnPropNameInTable="Process_NameColumn" msprop:Generator_UserColumnName="Process Name" type="xs:string" minOccurs="0" />
+              <xs:element name="Account_x0020_Number" msprop:Generator_ColumnVarNameInTable="columnAccount_Number" msprop:Generator_ColumnPropNameInRow="Account_Number" msprop:Generator_ColumnPropNameInTable="Account_NumberColumn" msprop:Generator_UserColumnName="Account Number" type="xs:string" minOccurs="0" />
+              <xs:element name="Debit" msprop:Generator_ColumnVarNameInTable="columnDebit" msprop:Generator_ColumnPropNameInRow="Debit" msprop:Generator_ColumnPropNameInTable="DebitColumn" msprop:Generator_UserColumnName="Debit" type="xs:string" minOccurs="0" />
+              <xs:element name="Credit" msprop:Generator_ColumnVarNameInTable="columnCredit" msprop:Generator_ColumnPropNameInRow="Credit" msprop:Generator_ColumnPropNameInTable="CreditColumn" msprop:Generator_UserColumnName="Credit" type="xs:string" minOccurs="0" />
+              <xs:element name="Note" msprop:Generator_ColumnVarNameInTable="columnNote" msprop:Generator_ColumnPropNameInRow="Note" msprop:Generator_ColumnPropNameInTable="NoteColumn" msprop:Generator_UserColumnName="Note" type="xs:string" minOccurs="0" />
+              <xs:element name="Account_x0020_Name" msprop:Generator_ColumnVarNameInTable="columnAccount_Name" msprop:Generator_ColumnPropNameInRow="Account_Name" msprop:Generator_ColumnPropNameInTable="Account_NameColumn" msprop:Generator_UserColumnName="Account Name" type="xs:string" minOccurs="0" />
+              <xs:element name="Post" msprop:Generator_ColumnVarNameInTable="columnPost" msprop:Generator_ColumnPropNameInRow="Post" msprop:Generator_ColumnPropNameInTable="PostColumn" msprop:Generator_UserColumnName="Post" type="xs:string" minOccurs="0" />
+              <xs:element name="Currency_x0020_Name" msprop:Generator_ColumnVarNameInTable="columnCurrency_Name" msprop:Generator_ColumnPropNameInRow="Currency_Name" msprop:Generator_ColumnPropNameInTable="Currency_NameColumn" msprop:Generator_UserColumnName="Currency Name" type="xs:string" minOccurs="0" />
+              <xs:element name="Fron_date" msprop:Generator_ColumnVarNameInTable="columnFron_date" msprop:Generator_ColumnPropNameInRow="Fron_date" msprop:Generator_ColumnPropNameInTable="Fron_dateColumn" msprop:Generator_UserColumnName="Fron_date" type="xs:string" minOccurs="0" />
+              <xs:element name="To_Date" msprop:Generator_ColumnVarNameInTable="columnTo_Date" msprop:Generator_ColumnPropNameInRow="To_Date" msprop:Generator_ColumnPropNameInTable="To_DateColumn" msprop:Generator_UserColumnName="To_Date" type="xs:string" minOccurs="0" />
+              <xs:element name="Curr_Exch" msprop:Generator_ColumnVarNameInTable="columnCurr_Exch" msprop:Generator_ColumnPropNameInRow="Curr_Exch" msprop:Generator_ColumnPropNameInTable="Curr_ExchColumn" msprop:Generator_UserColumnName="Curr_Exch" type="xs:string" minOccurs="0" />
+              <xs:element name="tDebit" msprop:Generator_ColumnVarNameInTable="columntDebit" msprop:Generator_ColumnPropNameInRow="tDebit" msprop:Generator_ColumnPropNameInTable="tDebitColumn" msprop:Generator_UserColumnName="tDebit" type="xs:string" minOccurs="0" />
+              <xs:element name="tCredit" msprop:Generator_ColumnVarNameInTable="columntCredit" msprop:Generator_ColumnPropNameInRow="tCredit" msprop:Generator_ColumnPropNameInTable="tCreditColumn" msprop:Generator_UserColumnName="tCredit" type="xs:string" minOccurs="0" />
+              <xs:element name="tDeff" msprop:Generator_ColumnVarNameInTable="columntDeff" msprop:Generator_ColumnPropNameInRow="tDeff" msprop:Generator_ColumnPropNameInTable="tDeffColumn" msprop:Generator_UserColumnName="tDeff" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Trail_Balance" msprop:Generator_TableClassName="Trail_BalanceDataTable" msprop:Generator_TableVarName="tableTrail_Balance" msprop:Generator_TablePropName="Trail_Balance" msprop:Generator_RowDeletingName="Trail_BalanceRowDeleting" msprop:Generator_RowChangingName="Trail_BalanceRowChanging" msprop:Generator_RowEvHandlerName="Trail_BalanceRowChangeEventHandler" msprop:Generator_RowDeletedName="Trail_BalanceRowDeleted" msprop:Generator_UserTableName="Trail_Balance" msprop:Generator_RowChangedName="Trail_BalanceRowChanged" msprop:Generator_RowEvArgName="Trail_BalanceRowChangeEvent" msprop:Generator_RowClassName="Trail_BalanceRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="from_date" msprop:Generator_ColumnVarNameInTable="columnfrom_date" msprop:Generator_ColumnPropNameInRow="from_date" msprop:Generator_ColumnPropNameInTable="from_dateColumn" msprop:Generator_UserColumnName="from_date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="to_date" msprop:Generator_ColumnVarNameInTable="columnto_date" msprop:Generator_ColumnPropNameInRow="to_date" msprop:Generator_ColumnPropNameInTable="to_dateColumn" msprop:Generator_UserColumnName="to_date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="curr_name" msprop:Generator_ColumnVarNameInTable="columncurr_name" msprop:Generator_ColumnPropNameInRow="curr_name" msprop:Generator_ColumnPropNameInTable="curr_nameColumn" msprop:Generator_UserColumnName="curr_name" type="xs:string" minOccurs="0" />
+              <xs:element name="curr_exch" msprop:Generator_ColumnVarNameInTable="columncurr_exch" msprop:Generator_ColumnPropNameInRow="curr_exch" msprop:Generator_ColumnPropNameInTable="curr_exchColumn" msprop:Generator_UserColumnName="curr_exch" type="xs:int" minOccurs="0" />
+              <xs:element name="acc_no" msprop:Generator_ColumnVarNameInTable="columnacc_no" msprop:Generator_ColumnPropNameInRow="acc_no" msprop:Generator_ColumnPropNameInTable="acc_noColumn" msprop:Generator_UserColumnName="acc_no" type="xs:int" minOccurs="0" />
+              <xs:element name="acc_name" msprop:Generator_ColumnVarNameInTable="columnacc_name" msprop:Generator_ColumnPropNameInRow="acc_name" msprop:Generator_ColumnPropNameInTable="acc_nameColumn" msprop:Generator_UserColumnName="acc_name" type="xs:string" minOccurs="0" />
+              <xs:element name="acc_debit" msprop:Generator_ColumnVarNameInTable="columnacc_debit" msprop:Generator_ColumnPropNameInRow="acc_debit" msprop:Generator_ColumnPropNameInTable="acc_debitColumn" msprop:Generator_UserColumnName="acc_debit" type="xs:double" minOccurs="0" />
+              <xs:element name="acc_credit" msprop:Generator_ColumnVarNameInTable="columnacc_credit" msprop:Generator_ColumnPropNameInRow="acc_credit" msprop:Generator_ColumnPropNameInTable="acc_creditColumn" msprop:Generator_UserColumnName="acc_credit" type="xs:double" minOccurs="0" />
+              <xs:element name="total_debit" msprop:Generator_ColumnVarNameInTable="columntotal_debit" msprop:Generator_ColumnPropNameInRow="total_debit" msprop:Generator_ColumnPropNameInTable="total_debitColumn" msprop:Generator_UserColumnName="total_debit" type="xs:double" minOccurs="0" />
+              <xs:element name="total_credit" msprop:Generator_ColumnVarNameInTable="columntotal_credit" msprop:Generator_ColumnPropNameInRow="total_credit" msprop:Generator_ColumnPropNameInTable="total_creditColumn" msprop:Generator_UserColumnName="total_credit" type="xs:double" minOccurs="0" />
+              <xs:element name="total_balance" msprop:Generator_ColumnVarNameInTable="columntotal_balance" msprop:Generator_ColumnPropNameInRow="total_balance" msprop:Generator_ColumnPropNameInTable="total_balanceColumn" msprop:Generator_UserColumnName="total_balance" type="xs:double" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="End_Balance" msprop:Generator_TableClassName="End_BalanceDataTable" msprop:Generator_TableVarName="tableEnd_Balance" msprop:Generator_RowChangedName="End_BalanceRowChanged" msprop:Generator_TablePropName="End_Balance" msprop:Generator_RowDeletingName="End_BalanceRowDeleting" msprop:Generator_RowChangingName="End_BalanceRowChanging" msprop:Generator_RowEvHandlerName="End_BalanceRowChangeEventHandler" msprop:Generator_RowDeletedName="End_BalanceRowDeleted" msprop:Generator_RowClassName="End_BalanceRow" msprop:Generator_UserTableName="End_Balance" msprop:Generator_RowEvArgName="End_BalanceRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="from_date" msprop:Generator_ColumnVarNameInTable="columnfrom_date" msprop:Generator_ColumnPropNameInRow="from_date" msprop:Generator_ColumnPropNameInTable="from_dateColumn" msprop:Generator_UserColumnName="from_date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="to_date" msprop:Generator_ColumnVarNameInTable="columnto_date" msprop:Generator_ColumnPropNameInRow="to_date" msprop:Generator_ColumnPropNameInTable="to_dateColumn" msprop:Generator_UserColumnName="to_date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="curr_name" msprop:Generator_ColumnVarNameInTable="columncurr_name" msprop:Generator_ColumnPropNameInRow="curr_name" msprop:Generator_ColumnPropNameInTable="curr_nameColumn" msprop:Generator_UserColumnName="curr_name" type="xs:string" minOccurs="0" />
+              <xs:element name="curr_exch" msprop:Generator_ColumnVarNameInTable="columncurr_exch" msprop:Generator_ColumnPropNameInRow="curr_exch" msprop:Generator_ColumnPropNameInTable="curr_exchColumn" msprop:Generator_UserColumnName="curr_exch" type="xs:double" minOccurs="0" />
+              <xs:element name="ptype" msprop:Generator_ColumnVarNameInTable="columnptype" msprop:Generator_ColumnPropNameInRow="ptype" msprop:Generator_ColumnPropNameInTable="ptypeColumn" msprop:Generator_UserColumnName="ptype" type="xs:int" minOccurs="0" />
+              <xs:element name="acc_no" msprop:Generator_ColumnVarNameInTable="columnacc_no" msprop:Generator_ColumnPropNameInRow="acc_no" msprop:Generator_ColumnPropNameInTable="acc_noColumn" msprop:Generator_UserColumnName="acc_no" type="xs:int" minOccurs="0" />
+              <xs:element name="acc_parent_no" msprop:Generator_ColumnVarNameInTable="columnacc_parent_no" msprop:Generator_ColumnPropNameInRow="acc_parent_no" msprop:Generator_ColumnPropNameInTable="acc_parent_noColumn" msprop:Generator_UserColumnName="acc_parent_no" type="xs:int" minOccurs="0" />
+              <xs:element name="acc_debit" msprop:Generator_ColumnVarNameInTable="columnacc_debit" msprop:Generator_ColumnPropNameInRow="acc_debit" msprop:Generator_ColumnPropNameInTable="acc_debitColumn" msprop:Generator_UserColumnName="acc_debit" type="xs:double" minOccurs="0" />
+              <xs:element name="acc_credit" msprop:Generator_ColumnVarNameInTable="columnacc_credit" msprop:Generator_ColumnPropNameInRow="acc_credit" msprop:Generator_ColumnPropNameInTable="acc_creditColumn" msprop:Generator_UserColumnName="acc_credit" type="xs:double" minOccurs="0" />
+              <xs:element name="acc_balance" msprop:Generator_ColumnVarNameInTable="columnacc_balance" msprop:Generator_ColumnPropNameInRow="acc_balance" msprop:Generator_ColumnPropNameInTable="acc_balanceColumn" msprop:Generator_UserColumnName="acc_balance" type="xs:double" minOccurs="0" />
+              <xs:element name="total_debit" msprop:Generator_ColumnVarNameInTable="columntotal_debit" msprop:Generator_ColumnPropNameInRow="total_debit" msprop:Generator_ColumnPropNameInTable="total_debitColumn" msprop:Generator_UserColumnName="total_debit" type="xs:double" minOccurs="0" />
+              <xs:element name="total_credit" msprop:Generator_ColumnVarNameInTable="columntotal_credit" msprop:Generator_ColumnPropNameInRow="total_credit" msprop:Generator_ColumnPropNameInTable="total_creditColumn" msprop:Generator_UserColumnName="total_credit" type="xs:double" minOccurs="0" />
+              <xs:element name="total_balance" msprop:Generator_ColumnVarNameInTable="columntotal_balance" msprop:Generator_ColumnPropNameInRow="total_balance" msprop:Generator_ColumnPropNameInTable="total_balanceColumn" msprop:Generator_UserColumnName="total_balance" type="xs:double" minOccurs="0" />
+              <xs:element name="acc_name" msprop:Generator_ColumnVarNameInTable="columnacc_name" msprop:Generator_ColumnPropNameInRow="acc_name" msprop:Generator_ColumnPropNameInTable="acc_nameColumn" msprop:Generator_UserColumnName="acc_name" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
